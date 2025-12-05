@@ -1,0 +1,8 @@
+{
+  "name": "SpotLog",
+  "description": "A minimalist photography spot recorder using AI to assist with descriptions.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
